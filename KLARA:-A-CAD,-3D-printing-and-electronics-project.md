@@ -15,7 +15,7 @@ What do you want to do?
    - I'm all set and I want to create my own 3D design on top of the keyring.
    - (Bonus-level) [I want to mod the CAD-file]( https://www.tinkercad.com/things/hZGGhuIIOhJ ). I'm gonna make KLARA even better!
 1. Help! It's not working. :((
-1. Who is Klara anyways?
+1. [Who is Klara anyways?](https://github.com/TeglaTech/Klara/wiki/Who-is-Klara%3F)
 
 
 ## Electronics
