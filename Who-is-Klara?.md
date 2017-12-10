@@ -1,4 +1,5 @@
 KLARA was designed by [Caroline Dahl](https://www.linkedin.com/in/carolinedahl/) for the [Stockholm Makerspace](https://www.makerspace.se/) + [MakerTjej](http://www.makertjej.se/) workshop at [Tekla](http://www.rollingstone.com/music/news/robyn-to-perform-at-second-tekla-fest-encouraging-women-in-technology-20160218), an awesome one-day tech festival for girls in Sweden. KLARA is named after Caroline's god daughter, also made in Sweden in 2017.
+
 ![Klara](https://github.com/TeglaTech/Klara/blob/master/pics/171126_Klara_3d_gammal_small.jpeg)
 
 ## Hall of fame
