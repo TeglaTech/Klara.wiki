@@ -17,37 +17,4 @@ What do you want to do?
 1. [Help!](https://github.com/TeglaTech/Klara/wiki/Troubleshooter-(English)) It's not working. :((
 1. [Who is Klara anyways?](https://github.com/TeglaTech/Klara/wiki/Who-is-Klara%3F)
 
-
-## Electronics
-Check out this [on-line simulation of the circuit]( https://www.tinkercad.com/things/g7BBVulhj2g ).
-
-Cupper conducts electricity. Instead of using wires or metal heated to over 200C (_solder_, which is classically used for circuits), adhesive cupper tracks are laid down inside the KLARA keyring to connect the components. 
-
-#### How long will my battery last?
-3V make the colour-changing LED use about 10mA, so with the 250 mAh coin battery, it'll last you 25h (250 mAh / 10mA). BUT because you need to push the button to close the circuit (make the circuit work), the KLARA will last **a Lot** longer than a day.
-
-
-
-_Knapp_ is Swedish for button.
-
-## Who is Klara?
-KLARA was designed by [Caroline Dahl](https://www.linkedin.com/in/carolinedahl/) for the [Stockholm Makerspace](https://www.makerspace.se/) + [MakerTjej](http://www.makertjej.se/) workshop at [Tekla](http://www.rollingstone.com/music/news/robyn-to-perform-at-second-tekla-fest-encouraging-women-in-technology-20160218), an awesome one-day tech festival for girls in Sweden. KLARA is named after Caroline's cute god daughter, also made in Sweden in 2017.
-
-#### Versions
-The original Tekla design was tested out by 50 kids in spring 2017. It was then modded during a trip through the US and the current version was put together at the Department of State in Washington and subsequently provided to schools in Syracuse NY as well as women from ChickTech, India, Kathmandu's makerspace Karkhana, Kazakhstan and South Korea.
-
-#### Hall of fame
-The original Tekla'17 3D-printing team
-* Deirdre Tobin
-* Amanda Edin
-* Karolina Törneland
-* Maria Aspvik (MASP)
-* Caroline Dahl
-* Sara Rahmani
-* Marie Gustafsson Friberger
-* Alexandra Jernberg
-
-Glorious proof-readers and beta-testers
-* Amanda Edin
-* Göran Nordahl
-* Harriet Aurell
+![Klara finished piece](https://github.com/TeglaTech/Klara/blob/master/pics/Klara_closeUp.jpg)
