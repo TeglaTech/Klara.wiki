@@ -14,6 +14,7 @@ What do you want to do?
 1. Electronics
    - I want to make my KLARA light up
    - Electronics is nifty. Tell me more.
+1. Help! It's not working. :((
 1. Who is Klara anyways?
 
 
@@ -47,16 +48,16 @@ Any normal 5mm LED will work, but colour-changing ones are most fun. Check out [
 **Cost** $5 for a set of 10 colour-changing LEDs, i.e. $0.5 each.
 
 
-###### Adhesive cupper tape, 5mm wide
-Cupper conducts electricity. Instead of using wires or solder (which is classically used in circuits), adhesive cupper tracks are laid down inside the KLARA keyring to connect the components. The design is made for 5mm wide cupper tape, but if you have wider cupper tape, you can of course cut it to fit KLARA.
-Order from [Sparkfun](https://www.sparkfun.com/products/13827), [Adafruit](https://www.adafruit.com/product/1128) or [Lawicel in Sweden](https://www.lawicel-shop.se/copper-tape-5mm-wide-15m-long).
+###### Adhesive cupper tape
+The design is made for 5mm wide cupper tape, but if you have wider cupper tape, you can of course cut it to fit KLARA.
+Order tape from [Sparkfun](https://www.sparkfun.com/products/13827), [Adafruit](https://www.adafruit.com/product/1128) or [Lawicel in Sweden](https://www.lawicel-shop.se/copper-tape-5mm-wide-15m-long).
 
-**Cost** $4. Just like the 3D-printer filaments, 15m is going to last you a loong time. You use about 0.01m for a keyring, less than 0.3 cents.
+**Cost** $4 for 15m. Just like the 3D-printer filament, 15m is going to last you a loong time. You use about 0.01m for a keyring, i.e. less than 0.3 cents' worth.
 
 ###### Coin Cell Battery Holder
 The battery needs to make a good connection with the rest of the KLARA circuit, so you'll need a battery holder. The cheapest KLARA-compatible battery holder we could find is this Connfly one for CR2032 batteries sold by TME. Ship to [Sweden](https://www.tme.eu/se/details/ds1092-10-w6l/batterier-fack-och-hallare/connfly/) or [elsewhere](https://www.tme.eu/en/details/ds1092-10-w6l/batteries-holders/connfly/).
 
-**Cost** $0.3
+**Cost** $0.3 each
 
 
 
@@ -71,6 +72,10 @@ How many keyrings do you want to print off?
 
 ## Electronics
 Check out this [on-line simulation of the circuit]( https://www.tinkercad.com/things/g7BBVulhj2g ).
+
+Cupper conducts electricity. Instead of using wires or metal heated to over 200C (_solder_, which is classically used for circuits), adhesive cupper tracks are laid down inside the KLARA keyring to connect the components. 
+
+Use a multimeter to see if parts of the KLARA circuit works.
 
 #### How long will my battery last?
 3V make the colour-changing LED use about 10mA, so with the 250 mAh coin battery, it'll last you 25h (250 mAh / 10mA). BUT because you need to push the button to close the circuit (make the circuit work), the KLARA will last **a Lot** longer than a day.
