@@ -16,7 +16,7 @@ What do you want to do?
 
 
 ## Print the keyring
-CAD model generated in Autodesk's [TinkerCAD](www.tinkercad.com) and sliced in Cura 15.04.6 using default settings for Normal quailty print and brim on an Ultimaker 2+.
+CAD model generated in Autodesk's [TinkerCAD]( https://www.tinkercad.com/ ) and sliced in Cura 15.04.6 using default settings for Normal quality print and brim on an Ultimaker 2+.
 Models were 3D-printed on the Ultimaker 2+ using Innofil3D PLA filament, 2.85mm diameter. Standard PLA-settings were used: 210C print, 60C bed.
 #### Get the 3D-model file
 How many keyrings do you want to print off?
