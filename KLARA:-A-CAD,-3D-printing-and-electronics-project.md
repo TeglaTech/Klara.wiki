@@ -2,6 +2,9 @@ Hello teacher, instructor and maker!
 
 This page is for you who want more insight into **KLARA**, a CAD, 3D-printing and electronics project. 
 
+KLARA is a 3D-printed box where you place a few electric parts to make a keyring that glows when you press it. Its design is simple and intuitive, and you don't need to use high temperature instruments (soldering) to make KLARA glow. 
+
+
 What do you want to do?
 1. MATERIAL: I need to buy stuff, like electric components and perhaps 3D-printer filament
 1. 3D-PRINT: Let's make that keyring!
@@ -10,20 +13,20 @@ What do you want to do?
    - (Bonus-level) [I want to mod the CAD-file]( https://www.tinkercad.com/things/hZGGhuIIOhJ ). I'm gonna make KLARA even better!
 1. Electronics
    - I want to make my KLARA light up
-   - Electronics is nifty, tell me more.
+   - Electronics is nifty. Tell me more.
 1. Who is Klara anyways?
 
 
 ## Material
 #### How much is it?
 The material cost per keychain is about $3.50.
-The budget you need to buy a set of each part below (for making several keychains) is $_____.
+The budget you need to buy a set of each part below (for making many keychains) is $_____.
 
-#### Where do I buy parts?
+#### Where do I get parts?
 
 ###### Filament
 Get any colour and material you feel like. Preferably the KLARA lid should be somewhat transparent, so you can see the LED light up.
-We use Innofil 2.85mm Natural PLA for the lid (Innofil3D PLA Natural) and hot pink PLA for the base (thanks to [Syracuse University Makerspace!](http://makerspace.syr.edu)) in an [Ultimaker 2+](https://ultimaker.com/en/products/ultimaker-2-plus). Or why not try a [glow-in-the-dark filament](https://www.innofil3d.com/product/innoglow-natural-2-85mm-500gr/) base? :)
+We use Innofil 2.85mm Natural PLA for the lid (Innofil3D PLA Natural) and hot pink PLA for the base (thanks to [Syracuse University Makerspace!](http://makerspace.syr.edu)) in an [Ultimaker 2+](https://ultimaker.com/en/products/ultimaker-2-plus). Or why not try a [glow-in-the-dark filament](https://www.innofil3d.com/product/innoglow-natural-2-85mm-500gr/) KLARA base? :)
 
 **Cost** A roll of 0.75kg filament is roughly $35.
 
