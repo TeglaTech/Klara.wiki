@@ -1,0 +1,1 @@
+![The Klara circuit infographic](https://github.com/TeglaTech/Klara/blob/master/pics/Klara_1.0.jpg)
