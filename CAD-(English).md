@@ -1,0 +1,1 @@
+![CAD of Klara](https://github.com/TeglaTech/Klara/blob/master/pics/TinkerCAD.png)
