@@ -13,7 +13,7 @@ What do you want to do?
    - (Bonus-level) [I want to mod the CAD-file]( https://www.tinkercad.com/things/hZGGhuIIOhJ ). I'm gonna make KLARA even better!
 1. Electronics
    - I want to make my KLARA light up
-   - Electronics is nifty. Tell me more.
+   - Electronics is curious. Tell me more.
 1. Help! It's not working. :((
 1. Who is Klara anyways?
 
@@ -26,10 +26,10 @@ The budget you need to buy a set of each part below (for making many keychains) 
 #### Where do I get parts?
 
 ###### Filament
-Get any colour and material you feel like. Preferably the KLARA lid should be somewhat transparent, so you can see the LED light up.
-We use Innofil 2.85mm Natural PLA for the lid (Innofil3D PLA Natural) and hot pink PLA for the base (thanks to [Syracuse University Makerspace!](http://makerspace.syr.edu)) in an [Ultimaker 2+](https://ultimaker.com/en/products/ultimaker-2-plus). Or why not try a [glow-in-the-dark filament](https://www.innofil3d.com/product/innoglow-natural-2-85mm-500gr/) KLARA base? :)
+Get any colour and material you like. Preferably the KLARA lid should have transparency, so you can see the LED light up.
+We use Innofil3D 2.85mm Natural PLA for the lid and hot pink PLA for the base (thanks to [Syracuse University Makerspace](http://makerspace.syr.edu) for printing!) in an [Ultimaker 2+](https://ultimaker.com/en/products/ultimaker-2-plus). Or why not try a [glow-in-the-dark filament](https://www.innofil3d.com/product/innoglow-natural-2-85mm-500gr/) KLARA base? :)
 
-**Cost** A roll of 0.75kg filament is roughly $35.
+**Cost** A roll of 0.75kg filament is roughly $35. Makes many, many keyrings.
 
 ###### Button
 Sparkfun’s [tactile button](https://www.sparkfun.com/products/10302).
@@ -38,12 +38,12 @@ If you're curious, check out [the data sheet](https://www.sparkfun.com/datasheet
 **Cost** $5 for a set of 12 buttons ($0.42 each)
 
 ###### Battery
-Use _a coin cell battery_, a 3V Lithium CR2032 type battery (250 mAh). It will last you, like, Forever. NB not all round, small batteries work, it needs to be a CR2032. That's because the KLARA lid is designed to push down on the battery properly to create a robust circuit. Buy in your local store, or at eg [Sparkfun](https://www.sparkfun.com/products/338).
+Use _a coin cell battery_, a 3V Lithium CR2032 type battery (250 mAh). It will last you, like, Forever. NB not all round, small batteries work; it needs to be a CR2032. That's because the KLARA lid is designed to push down on a CR2032 battery to create a robust circuit. Buy in your local store, or at e.g. [Sparkfun](https://www.sparkfun.com/products/338).
 
 **Cost** About $2 each.
 
 ###### LED
-Any normal 5mm LED will work, but colour-changing ones are most fun. Check out [Adafruit](https://www.adafruit.com/product/679) or [Lawicel in Sweden](https://www.lawicel-shop.se/diffused-5mm-slow-fade-rgb-led-10p).
+Any normal 5mm LED with 2 legs will work. Adafruit's colour-changing ones are the most fun. Check out [Adafruit](https://www.adafruit.com/product/679) or [Lawicel in Sweden](https://www.lawicel-shop.se/diffused-5mm-fast-fade-rgb-led-10p).
 
 **Cost** $5 for a set of 10 colour-changing LEDs, i.e. $0.5 each.
 
@@ -62,13 +62,15 @@ The battery needs to make a good connection with the rest of the KLARA circuit, 
 
 
 ## Print the keyring
-CAD model generated in Autodesk's [TinkerCAD]( https://www.tinkercad.com/ ) and sliced in Cura 15.04.6 using default settings for Normal quality print and brim on an Ultimaker 2+.
-Models were 3D-printed on the Ultimaker 2+ using Innofil3D PLA filament, 2.85mm diameter. Standard PLA-settings were used: 210C print, 60C bed.
+The KLARA CAD model was generated in Autodesk's [TinkerCAD]( https://www.tinkercad.com/ ). TinkerCAD is a browser-based, free 3D-design tool. It's a good software to start CADing in. In TinkerCAD, you can export and download the KLARA 3D-files, modify the KLARA design and even order KLARA 3D-prints if you don't have a 3D-printer of your own.
+
+There are different kinds of 3D-printers. Find out how to work the one you have. At the Stockholm Makerspace, we have Ultimaker 2+. Ultimakers prints a 3D-model slide by slice, and the TinkerCAD model needs to be pre-parsed in terms of slices so that Ultimaker understands it. KLARA was sliced in [Cura 15.04.6](https://ultimaker.com/en/products/ultimaker-cura-software) using default settings for normal quality print and brim. KLARA is printed in a common 3D-print plastic called PLA, specifically Innofil3D PLA filament with 2.85mm diameter. You modify the temperature settings on the 3D-printer according to your material, so that it melts at the printer head and solidifies at the printer bed where your model is made. For KLARA, standard PLA-settings were used: 210C print head and 60C bed.
+
 #### Get the 3D-model file
 How many keyrings do you want to print off?
 
-[Just one for me]( https://www.tinkercad.com/things/encvok8OsnT )     
-[6 keyrings please.]( https://www.tinkercad.com/things/dRj3JJfcXwC )
+Just one for me: [Get from TinkerCAD]( https://www.tinkercad.com/things/encvok8OsnT )  [Download STL-file](https://github.com/TeglaTech/Klara)
+6 keyrings please: [Get from TinkerCAD]( https://www.tinkercad.com/things/dRj3JJfcXwC )  [Download STL-file](https://github.com/TeglaTech/Klara)
 
 ## Electronics
 Check out this [on-line simulation of the circuit]( https://www.tinkercad.com/things/g7BBVulhj2g ).
