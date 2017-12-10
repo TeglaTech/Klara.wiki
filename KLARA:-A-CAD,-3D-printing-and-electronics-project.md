@@ -1,6 +1,6 @@
 Hello teacher, instructor and maker!
 
-These notes are for you who want more insight into **KLARA**, a CAD, 3D-printing and electronics project. 
+This page is for you who want more insight into **KLARA**, a CAD, 3D-printing and electronics project. 
 
 What do you want to do?
 1. START: I need to buy stuff, like electric components and perhaps 3D-printer filament
