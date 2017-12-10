@@ -1,19 +1,19 @@
-Hello teacher, instructor and maker!
+Hej!
 
 This page is for you who want more insight into **KLARA**, a CAD, 3D-printing and electronics project. 
 
-KLARA is a 3D-printed box where you place a few electric parts to make a keyring that glows when you press it. Its design is simple and intuitive, and you don't need to use high temperature instruments (soldering) to make KLARA glow. 
+KLARA is a 3D-printed custom box where you place a few electric parts to make a keyring that glows when you press it. Its design is simple and intuitive, and you don't need to use high temperature instruments (soldering) to make KLARA glow. 
 
 
 What do you want to do?
 1. [MATERIAL: I need to buy stuff, like electric components and perhaps 3D-printer filament](https://github.com/TeglaTech/Klara/wiki/Material-(English))
 1. [3D-PRINT: Let's make that keyring!](https://github.com/TeglaTech/Klara/wiki/3D-printing-(English))
-1. CAD
-   - I'm all set and I want to create my own 3D design on top of the keyring.
-   - (Bonus-level) [I want to mod the CAD-file]( https://www.tinkercad.com/things/hZGGhuIIOhJ ). I'm gonna make KLARA even better!
 1. Electronics
    - [I want to make my KLARA light up](https://github.com/TeglaTech/Klara/wiki/The-KLARA-circuit)
    - Electronics is curious. [Tell me more.](https://github.com/TeglaTech/Klara/wiki/Electronics-(English))
+1. CAD
+   - I'm all set and I want to create my own 3D design on top of the keyring.
+   - (Bonus-level) [I want to mod the CAD-file]( https://www.tinkercad.com/things/hZGGhuIIOhJ ). I'm gonna make KLARA even better!
 1. Help! It's not working. :((
 1. Who is Klara anyways?
 
@@ -36,4 +36,20 @@ _Knapp_ is Swedish for button.
 KLARA was designed by [Caroline Dahl](https://www.linkedin.com/in/carolinedahl/) for the [Stockholm Makerspace](https://www.makerspace.se/) + [MakerTjej](http://www.makertjej.se/) workshop at [Tekla](http://www.rollingstone.com/music/news/robyn-to-perform-at-second-tekla-fest-encouraging-women-in-technology-20160218), an awesome one-day tech festival for girls in Sweden. KLARA is named after Caroline's cute god daughter, also made in Sweden in 2017.
 
 #### Versions
-The original Tekla design was tested out by 30 kids in spring 2017. It was then modded during a trip through the US and the current version was first put together at the Department of State in Washington and subsequently given away to schools in Syracuse NY as well as women from ChickTech, India, Kathmandu's makerspace Karkhana, Kazakhstan and South Korea.
+The original Tekla design was tested out by 50 kids in spring 2017. It was then modded during a trip through the US and the current version was put together at the Department of State in Washington and subsequently provided to schools in Syracuse NY as well as women from ChickTech, India, Kathmandu's makerspace Karkhana, Kazakhstan and South Korea.
+
+#### Hall of fame
+The original Tekla'17 3D-printing team
+* Deirdre Tobin
+* Amanda Edin
+* Karolina Törneland
+* Maria Aspvik (MASP)
+* Caroline Dahl
+* Sara Rahmani
+* Marie Gustafsson Friberger
+* Alexandra Jernberg
+
+Glorious proof-readers and beta-testers
+* Amanda Edin
+* Göran Nordlund
+* Harriet Aurell
