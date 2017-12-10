@@ -29,7 +29,7 @@ We use Innofil 2.85mm Natural PLA for the lid (Innofil3D PLA Natural) and hot pi
 
 ###### Button
 Sparkfun’s [tactile button](https://www.sparkfun.com/products/10302).
-If you're curious, check out [the data sheet](https://www.sparkfun.com/datasheets/Components/Buttons/TSA12110%20TACT%20SWITCH.jpg) with exact dimensions. Are you in Sweden? Order [here](Sweden: https://www.lawicel-shop.se/tactile-button-assortment) instead.
+If you're curious, check out [the data sheet](https://www.sparkfun.com/datasheets/Components/Buttons/TSA12110%20TACT%20SWITCH.jpg) with exact dimensions. Are you in Sweden? Order [here](https://www.lawicel-shop.se/tactile-button-assortment) instead.
 
 **Cost** $5 for a set of 12 buttons ($0.42 each)
 
@@ -39,21 +39,21 @@ Use _a coin cell battery_, a 3V Lithium CR2032 type battery (250 mAh). It will l
 **Cost** About $2 each.
 
 ###### LED
-Any normal 5mm LED will work, but colour-changing ones are most fun. Check out [Adafruit](https://www.adafruit.com/product/679). 
-
-Sweden:  https://www.lawicel-shop.se/diffused-5mm-slow-fade-rgb-led-10p
+Any normal 5mm LED will work, but colour-changing ones are most fun. Check out [Adafruit](https://www.adafruit.com/product/679) or [Lawicel in Sweden](https://www.lawicel-shop.se/diffused-5mm-slow-fade-rgb-led-10p).
 
 **Cost** $5 for a set of 10 colour-changing LEDs, i.e. $0.5 each.
 
 
-###### Adhesive cupper tape, 5mm wide ($4)
-	https://www.lawicel-shop.se/copper-tape-5mm-wide-15m-long
-https://www.sparkfun.com/products/13827
+###### Adhesive cupper tape, 5mm wide
+Cupper conducts electricity. Instead of using wires or solder (which is classically used in circuits), adhesive cupper tracks are laid down inside the KLARA keyring to connect the components. The design is made for 5mm wide cupper tape, but if you have wider cupper tape, you can of course cut it to fit KLARA.
+Order from [Sparkfun](https://www.sparkfun.com/products/13827), [Adafruit](https://www.adafruit.com/product/1128) or [Lawicel in Sweden](https://www.lawicel-shop.se/copper-tape-5mm-wide-15m-long).
+
+**Cost** $4. Just like the 3D-printer filaments, 15m is going to last you a loong time. You use about 0.01m for a keyring, less than 0.3 cents.
 
 ###### Coin Cell Battery Holder
-batterihållare  / sockel
-https://www.tme.eu/se/details/ds1092-10-w6l/batterier-fack-och-hallare/connfly/
-CONNFLY’s coin cell holder for CR2032 ($0.3)
+The battery needs to make a good connection with the rest of the KLARA circuit, so you'll need a battery holder. The cheapest KLARA-compatible battery holder we could find is this Connfly one for CR2032 batteries sold by TME. Ship to [Sweden](https://www.tme.eu/se/details/ds1092-10-w6l/batterier-fack-och-hallare/connfly/) or [elsewhere](https://www.tme.eu/en/details/ds1092-10-w6l/batteries-holders/connfly/).
+
+**Cost** $0.3
 
 
 
