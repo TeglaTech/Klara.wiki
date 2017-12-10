@@ -4,9 +4,9 @@ This page is for you who want more insight into **KLARA**, a CAD, 3D-printing an
 
 What do you want to do?
 1. MATERIAL: I need to buy stuff, like electric components and perhaps 3D-printer filament
-1. 3D-PRINT: Let me print that keyring!
+1. 3D-PRINT: Let's make that keyring!
 1. CAD
-   - I'm all set and I want to create my own 3D design.
+   - I'm all set and I want to create my own 3D design on top of the keyring.
    - (Bonus-level) [I want to mod the CAD-file]( https://www.tinkercad.com/things/hZGGhuIIOhJ ). I'm gonna make KLARA even better!
 1. Electronics
    - I want to make my KLARA light up
@@ -17,7 +17,7 @@ What do you want to do?
 ## Material
 #### How much is it?
 The material cost per keychain is about $3.50.
-Budget to buy a set of each part below (for making several keychains) is 
+The budget you need to buy a set of each part below (for making several keychains) is $_____.
 
 #### Where do I buy parts?
 
@@ -28,22 +28,18 @@ We use Innofil 2.85mm Natural PLA for the lid (Innofil3D PLA Natural) and hot pi
 **Cost** A roll of 0.75kg filament is roughly $35.
 
 ###### Button
-Sweden: https://www.lawicel-shop.se/tactile-button-assortment
 Sparkfun’s [tactile button](https://www.sparkfun.com/products/10302).
-Check out [the data sheet](https://www.sparkfun.com/datasheets/Components/Buttons/TSA12110%20TACT%20SWITCH.jpg) with exact dimensions
+If you're curious, check out [the data sheet](https://www.sparkfun.com/datasheets/Components/Buttons/TSA12110%20TACT%20SWITCH.jpg) with exact dimensions. Are you in Sweden? Order [here](Sweden: https://www.lawicel-shop.se/tactile-button-assortment) instead.
 
 **Cost** $5 for a set of 12 buttons ($0.42 each)
 
 ###### Battery
-3V Lithium CR2032 type battery with 250mAh
-Buy in your local store or at eg [Sparkfun](https://www.sparkfun.com/products/338).
+Use _a coin cell battery_, a 3V Lithium CR2032 type battery (250 mAh). It will last you, like, Forever. NB not all round, small batteries work, it needs to be a CR2032. That's because the KLARA lid is designed to push down on the battery properly to create a robust circuit. Buy in your local store, or at eg [Sparkfun](https://www.sparkfun.com/products/338).
 
-**Cost** $2 each
+**Cost** About $2 each.
 
 ###### LED
-Any 5mm LED works, but colour-changing ones are most fun: 
-[Adafruit](https://www.adafruit.com/product/679)
-Framspänningen är runt 3.4V, bit fainter at 3V. At 3.0V drar de runt 10mA.
+Any normal 5mm LED will work, but colour-changing ones are most fun. Check out [Adafruit](https://www.adafruit.com/product/679). 
 
 Sweden:  https://www.lawicel-shop.se/diffused-5mm-slow-fade-rgb-led-10p
 
@@ -72,6 +68,9 @@ How many keyrings do you want to print off?
 
 ## Electronics
 Check out this [on-line simulation of the circuit]( https://www.tinkercad.com/things/g7BBVulhj2g ).
+
+#### How long will my battery last?
+3V make the colour-changing LED use about 10mA, so with the 250 mAh coin battery, it'll last you 25h (250 mAh / 10mA). BUT because you need to push the button to close the circuit (make the circuit work), the KLARA will last **a Lot** longer than a day.
 
 
 
