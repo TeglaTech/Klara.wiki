@@ -27,7 +27,7 @@ The budget you need to buy a set of each part below (for making many keychains) 
 
 ###### Filament
 Get any colour and material you like. Preferably the KLARA lid should have transparency, so you can see the LED light up.
-We use Innofil3D 2.85mm Natural PLA for the lid and hot pink PLA for the base (thanks to [Syracuse University Makerspace](http://makerspace.syr.edu) for printing!) in an [Ultimaker 2+](https://ultimaker.com/en/products/ultimaker-2-plus). Or why not try a [glow-in-the-dark filament](https://www.innofil3d.com/product/innoglow-natural-2-85mm-500gr/) KLARA base? :)
+We use Innofil3D 2.85mm Natural PLA for the lid in an [Ultimaker 2+](https://ultimaker.com/en/products/ultimaker-2-plus) and hot pink PLA for the base (thanks to [Syracuse University Makerspace](http://makerspace.syr.edu) for printing these!). Or why not try a [glow-in-the-dark filament](https://www.innofil3d.com/product/innoglow-natural-2-85mm-500gr/) KLARA base? :)
 
 **Cost** A roll of 0.75kg filament is roughly $35. Makes many, many keyrings.
 
