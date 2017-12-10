@@ -51,5 +51,5 @@ The original Tekla'17 3D-printing team
 
 Glorious proof-readers and beta-testers
 * Amanda Edin
-* Göran Nordlund
+* Göran Nordahl
 * Harriet Aurell
