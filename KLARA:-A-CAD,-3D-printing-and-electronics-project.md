@@ -21,7 +21,7 @@ What do you want to do?
 ## Material
 #### How much is it?
 The material cost per keychain is about $3.50.
-The budget you need to buy a set of each part below (for making many keychains) is $_____.
+The budget you need to buy a set of each part below (for making many keychains) is circa $50 + postage.
 
 #### Where do I get parts?
 
@@ -83,3 +83,9 @@ Use a multimeter to see if parts of the KLARA circuit works.
 
 
 _Knapp_ is Swedish for button.
+
+## Who is Klara?
+KLARA was designed by [Caroline Dahl](https://www.linkedin.com/in/carolinedahl/) for the [Stockholm Makerspace](https://www.makerspace.se/) + [MakerTjej](http://www.makertjej.se/) workshop at [Tekla](http://www.rollingstone.com/music/news/robyn-to-perform-at-second-tekla-fest-encouraging-women-in-technology-20160218), an awesome one-day tech festival for girls in Sweden. KLARA is named after Caroline's cute god daughter, also made in Sweden in 2017.
+
+#### Versions
+The original Tekla design was tested out by 30 kids in spring 2017. It was then modded during a trip through the US and the current version was first put together at the Department of State in Washington and subsequently given away to schools in Syracuse NY as well as women from ChickTech, India, Kathmandu's makerspace Karkhana, Kazakhstan and South Korea.
