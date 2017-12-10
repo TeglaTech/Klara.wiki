@@ -1,11 +1,11 @@
 Hej!
 
-This page is for you who want more insight into **KLARA**, a CAD, 3D-printing and electronics project. 
+You want to know more about **KLARA**, a CAD, 3D-printing and electronics project. 
 
 KLARA is a 3D-printed custom box where you place a few electric parts to make a keyring that glows when you press it. Its design is simple and intuitive, and you don't need to use high temperature instruments (soldering) to make KLARA glow. 
 
 
-What do you want to do?
+What do you want to do now?
 1. [MATERIAL: I need to buy stuff, like electric components and perhaps 3D-printer filament](https://github.com/TeglaTech/Klara/wiki/Material-(English))
 1. [3D-PRINT: Let's make that keyring!](https://github.com/TeglaTech/Klara/wiki/3D-printing-(English))
 1. Electronics
