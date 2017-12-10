@@ -3,6 +3,10 @@ The KLARA CAD model was generated in Autodesk's [TinkerCAD]( https://www.tinkerc
 
 There are different kinds of 3D-printers. Find out how to work the one you have. At the Stockholm Makerspace, we have Ultimaker 2+. Ultimakers prints a 3D-model slide by slice, and the TinkerCAD model needs to be pre-parsed in terms of slices so that Ultimaker understands it. KLARA was sliced in [Cura 15.04.6](https://ultimaker.com/en/products/ultimaker-cura-software) using default settings for normal quality print and brim. KLARA is printed in a common 3D-print plastic called PLA, specifically Innofil3D PLA filament with 2.85mm diameter. You modify the temperature settings on the 3D-printer according to your material, so that it melts at the printer head and solidifies at the printer bed where your model is made. For KLARA, standard PLA-settings were used: 210C print head and 60C bed.
 
+![KLARA base](https://github.com/TeglaTech/Klara/blob/master/pics/top.JPG)
+
+Fyi "KNAPP" is Swedish for button.
+
 ### Get the 3D-model file
 How many keyrings do you want to print off?
 
