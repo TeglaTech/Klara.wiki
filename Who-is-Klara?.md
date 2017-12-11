@@ -4,10 +4,10 @@ KLARA was designed by [Caroline Dahl](https://www.linkedin.com/in/carolinedahl/)
 
 ## Hall of fame
 #### The original Tekla'17 3D-printing team
-* Deirdre Tobin
+* Maria Aspvik (MASP)
 * Amanda Edin
 * Karolina Törneland
-* Maria Aspvik (MASP)
+* Deirdre Tobin
 * Caroline Dahl
 * Sara Rahmani
 * Marie Gustafsson Friberger
