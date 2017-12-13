@@ -10,7 +10,7 @@ What do you want to do now?
 1. [3D-PRINT: Let's make that keyring!](https://github.com/TeglaTech/Klara/wiki/3D-printing-(English))
 1. Electronics
    - [I want to make my KLARA light up](https://github.com/TeglaTech/Klara/wiki/The-KLARA-circuit)
-   - Electronics is curious. [Tell me more.](https://github.com/TeglaTech/Klara/wiki/Electronics-(English))
+   - I'm curious about electronics. [Tell me more.](https://github.com/TeglaTech/Klara/wiki/Electronics-(English))
 1. CAD
    - I'm all set and [I want to create my own 3D design](https://github.com/TeglaTech/Klara/wiki/CAD-(English)) on top of the keyring.
    - (Bonus-level) [I want to mod the CAD-file]( https://www.tinkercad.com/things/hZGGhuIIOhJ ). I'm gonna make KLARA even better!
