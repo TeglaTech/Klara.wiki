@@ -28,8 +28,8 @@ Any normal 5mm LED with 2 legs will work. Adafruit's colour-changing ones are th
 **Cost** $5 for a set of 10 colour-changing LEDs, i.e. $0.5 each.
 
 
-### Adhesive cupper tape
-The design is made for 5mm wide cupper tape, but if you have wider cupper tape, you can of course cut it to fit KLARA.
+### Adhesive copper tape
+The design is made for 5mm wide copper tape, but if you have wider copper tape, you can of course cut it to fit KLARA.
 Order tape from [Sparkfun](https://www.sparkfun.com/products/13827), [Adafruit](https://www.adafruit.com/product/1128) or [Lawicel in Sweden](https://www.lawicel-shop.se/copper-tape-5mm-wide-15m-long).
 
 **Cost** $4 for 15m. Just like the 3D-printer filament, 15m is going to last you a loong time. You use about 0.01m for a keyring, i.e. less than 0.3 cents' worth.
