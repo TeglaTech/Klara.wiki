@@ -16,6 +16,7 @@ KLARA was designed by [Caroline Dahl](https://www.linkedin.com/in/carolinedahl/)
 #### Glorious proof-readers and beta-testers
 * Amanda Edin
 * Göran Nordahl
+* Deirdre Tobin
 * Harriet Aurell
 
 ## Versions
