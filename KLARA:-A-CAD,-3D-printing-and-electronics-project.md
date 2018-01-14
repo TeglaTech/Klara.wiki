@@ -16,7 +16,7 @@ What do you want to do?
    - I'm curious about electronics. [Tell me more.](https://github.com/TeglaTech/Klara/wiki/Electronics-(English))
 1. CAD
    - [I want to make my own 3D design](https://github.com/TeglaTech/Klara/wiki/CAD-(English)) on top of the keyring.
-   - (Bonus-level) [I want to mod the CAD-file]( https://www.tinkercad.com/things/hZGGhuIIOhJ ). I'm gonna make KLARA even better!
+   - [Actually, I want to mod the CAD-file]( https://www.tinkercad.com/things/hZGGhuIIOhJ ). I'm gonna make KLARA even better!
 1. [Help!](https://github.com/TeglaTech/Klara/wiki/Troubleshooter-(English)) It's not working. :((
 1. [Who is Klara anyways?](https://github.com/TeglaTech/Klara/wiki/Who-is-Klara%3F)
 
