@@ -2,7 +2,7 @@ Hej!
 
 You want to know more about **KLARA**, a CAD, 3D-printing and electronics project. 
 
-KLARA is a 3D-printed box where you place a few parts to make a keyring that glows when you press it. Its design is simple, and you don't need to use high temperature instruments (soldering) to make KLARA glow.
+KLARA is a 3D-printed box where you place a few parts to make a keyring that glows when you press it. Its design is simple, and you don't need to use high temperature instruments (soldering) to make KLARA glow. The battery lasts a long time.
 
 To do Klara, you need a 3D-printer, to buy a few easy electric parts and, if you want to do computer design, a computer.
 That's it.
